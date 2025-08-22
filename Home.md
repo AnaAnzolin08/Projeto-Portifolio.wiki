@@ -120,15 +120,6 @@ Passo | Ação | Resultado Esperado
 | 5 | Clicar em**Iniciar Passeio** | Sistema inicia o passeio e exibe cronômetro. |
 | 6 | Clicar em**Finalizar Passeio** | Sistema finaliza o passeio e o adiciona ao histórico. |
 
-**Potenciais Bugs:**
-
-Após análise do código de teste Cypress para o Gerenciador de Passeio Pet, foram identificados os seguintes possíveis problemas:
-
-- **Validação de tempo mínimo:** O sistema rejeita agendamentos com menos de 10 minutos de antecedência (identificado no TC02). Este comportamento pode ser intencional conforme requisitos ou pode ser considerado uma limitação indesejada.
-- **Seleção de passeio imprecisa:** No TC03, os testes acionam os botões de iniciar e finalizar sem especificar qual passeio está sendo afetado, sugerindo possível falha na identificação específica de passeios ou limitação para gerenciar apenas um passeio por vez.
-- **Problemas de interface com botão de exclusão:** O TC04 utiliza {force: true} para clicar no botão de exclusão, indicando possíveis problemas de visibilidade ou sobreposição de elementos na interface.
-    - **Exclusão total sem confirmação:** O TC05 sugere que a função de limpar histórico remove todos os passeios sem solicitar confirmação, representando risco de perda acidental de dados.
-
 **Plano e Estratégia de Testes**
 
 **Estratégia de Testes Adaptada**
