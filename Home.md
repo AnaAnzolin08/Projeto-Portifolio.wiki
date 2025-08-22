@@ -49,6 +49,32 @@ US-3 | Gerenciar Histórico | 8h
 US-4 | Agendamento Múltiplo | 10h
 
 
+caso de teste 
+<html>
+<body>
+<!--StartFragment--><ul>
+<li></li>
+</ul>
+<p><strong>Caso de teste</strong></p>
+
+ID | Objetivo | Passos | Resultado Esperado
+-- | -- | -- | --
+TC01 | Validar agendamento com data/hora futura. | 1. Acessar app. 2. Inserir data/hora futura. 3. Clicar "Agendar". | Mensagem de sucesso com "agendado".
+TC02 | Verificar rejeição com menos de 10min. | 1. Acessar app. 2. Inserir data/hora com <10min. 3. Clicar "Agendar". | Erro com "menos de 10 minutos".
+TC03 | Testar fluxo início-conclusão. | 1. Acessar app. 2. Clicar "Iniciar". 3. Clicar "Finalizar". | Mensagens "iniciado" e "concluído".
+TC04 | Validar remoção de agendamento. | 1. Agendar passeio. 2. Clicar botão exclusão. | Mensagem "removido".
+TC05 | Verificar limpeza do histórico. | 1. Agendar passeios. 2. Clicar "Limpar Histórico". | Lista vazia.
+TC06 | Validar múltiplos agendamentos. | 1. Agendar 3 passeios seguidos. | Lista com 3 historico.
+TC07 | Impedir agendamento no passado. | 1. Inserir data/hora passada. 2. Clicar "Agendar". | Erro "não é possível agendar no passado".
+TC08 | Rejeitar agendamento incompleto. | 1. Acessar app. 2. Deixar campos vazios. 3. Clicar "Agendar". | Erro indicando campos obrigatórios.
+TC09 | Validar status no histórico. | Verificar histórico após iniciar e finalizar. | Status "iniciado" e "finalizado" no histórico.
+
+
+<p><strong>Caso de Teste</strong></p>
+<!-- notionvc: 257a003f-8eb9-4191-95cc-3ad14d7fd4f4 --><!--EndFragment-->
+</body>
+</html>
+
 <!-- notionvc: 5aafb36e-5850-4367-8444-1bec7fb7bb08 --><!--EndFragment-->
 </body>
 </html>
