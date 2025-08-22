@@ -52,7 +52,6 @@ US-4 | Agendamento Múltiplo | 10h
 <!-- notionvc: 5aafb36e-5850-4367-8444-1bec7fb7bb08 --><!--EndFragment-->
 </body>
 </html>
-
-<img width="1652" height="861" alt="image" src="https://github.com/user-attachments/assets/5c9c8b56-c410-47a0-92c3-c6d215a895bf" />
+<img width="1652" height="861" alt="image" src="https://github.com/user-attachments/assets/e213a97b-32fc-41b8-87d9-06d1ef83fd03" />
 
 
